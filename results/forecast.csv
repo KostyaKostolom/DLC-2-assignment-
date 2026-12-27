@@ -1,0 +1,7 @@
+population,model,expected_AP,expected_alerts_per_10000,false_alarms_per_10000_all,false_alarms_per_10000_normal
+New URL domains,TF-IDF LR,0.999472523616193,4229,3,5
+New URL domains,Char CNN,0.9993351505719884,4228,1,2
+New HDFS blocks,Event counts LR,0.9691867872635306,302,10,11
+New HDFS blocks,GRU,0.986882457998358,284,0,0
+New HDFS exact sequences,Event counts LR,0.9457953567586525,2271,201,255
+New HDFS exact sequences,GRU,0.9693660462895728,1913,0,0

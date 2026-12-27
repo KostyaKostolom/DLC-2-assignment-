@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.securebank-login.example,phishing,www. shortcut + login lure in domain
+https://www.mybank.example-account.example,phishing,brand name in subdomain
+https://www.rnybank.example,phishing,look-alike characters (rn for m)
+https://www.secure.mypay.example,phishing,reassuring subdomain + brand
+https://www.webmail-portal.example,phishing,"fake webmail portal, no path"
+https://example.com/login,legitimate,plain path
+https://news.example.org/world/article-2026,legitimate,long path without query
+https://docs.example.net/3/library/parse.html,legitimate,documentation-like nested path
+https://search.example.com/search?q=test,legitimate,single query parameter
+https://shop.example.org/cart?id=42&ref=home,legitimate,multiple query parameters

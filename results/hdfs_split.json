@@ -1,0 +1,8 @@
+{
+  "train": 105000,
+  "validation": 22500,
+  "test": 22500,
+  "seen": 21606,
+  "unseen": 894,
+  "unseen_positives": 187
+}

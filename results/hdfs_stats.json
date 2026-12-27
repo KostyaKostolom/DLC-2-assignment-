@@ -1,0 +1,10 @@
+{
+  "blocks": 150000,
+  "normal": 145608,
+  "anomalies": 4392,
+  "median_length": 19.0,
+  "p95_length": 28.0,
+  "max_length": 284,
+  "distinct_events": 27,
+  "L": 28
+}

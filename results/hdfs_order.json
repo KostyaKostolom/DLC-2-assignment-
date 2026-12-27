@@ -1,0 +1,7 @@
+{
+  "original_AP": 0.9868824579983579,
+  "shuffled_full_AP": 0.08819533825152942,
+  "full_change": -0.8986871197468285,
+  "shuffled_prefix_AP": 0.071630751113897,
+  "prefix_change": -0.915251706884461
+}
